@@ -1,13 +1,16 @@
-# try:
-#     number1 = int(input("Enter number 1: "))
-#     number2 = int(input("Enter number 2: "))
+############################################
+# try / except
+############################################
+try:
+    number1 = int(input("Enter number 1: "))
+    number2 = int(input("Enter number 2: "))
 
-#     result = number1 / number2
+    result = number1 / number2
 
-#     print(result)
+    print(result)
 
-# except:
-#     print("Something went wrong")
+except:
+    print("Something went wrong")
 
 
 
@@ -28,31 +31,42 @@
 #     print("after exception")
 
 
-# try:
-#     num1 = float(input("Enter number 1: "))
-#     num2 = float(input("Enter number 2: "))
-#     # open('file.txt')
-#     result = num1 / num2
-#     print(result)
-
-# except ZeroDivisionError:
-#     print("You can't divide by zero")
-# except ValueError:
-#     print("Please enter a number")
-# except Exception as e:
-#     print(e)
+############################################
+# multiple excepts
+############################################
 
 
-# print("after the result")
+try:
+    num1 = float(input("Enter number 1: "))
+    num2 = float(input("Enter number 2: "))
+    # open('file.txt')
+    result = num1 / num2
+    print(result)
+
+except ZeroDivisionError:
+    print("You can't divide by zero")
+except ValueError:
+    print("Please enter a number")
+except Exception as e:
+    print(e)
 
 
-# try: 
-#     num = int(input("Enter a number: "))
-#     if num == 0:
-#         raise ValueError("You can't enter zero")
+print("after the result")
 
-# except ValueError as e:
-#     print(e)
+
+try: 
+    num = int(input("Enter a number: "))
+    if num == 0:
+        raise ValueError("You can't enter zero")
+
+except ValueError as e:
+    print(e)
+
+
+
+############################################
+# try, except, else, finally
+############################################
 
 
 try:
